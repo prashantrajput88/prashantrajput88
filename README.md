@@ -1,43 +1,15 @@
-## Selected work
 
-<div align="center">
+## 🌐 Socials:
+[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/https://bsky.app/) [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/https://www.behance.net/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/prashant-kumar-76a417289/) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://in.pinterest.com/) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/https://codepen.io/editor/pen?tour=welcome) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Prashant Singh Chauhan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prashantrajput7150@gmail.com) 
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=prashantrajput88"><img src="https://www.gitskins.com/api/section/hero?username=prashantrajput88&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129985000%3Fu%3D2e1c21cfdd51d610567280cdce4006589978afd9%26v%3D4" alt="prashantrajput88 hero visual" /></a>
-</p>
+# 💻 Tech Stack:
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=prashantrajput88&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=prashantrajput88&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=prashantrajput88&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<p><b>Freelance developer or consultant</b></p>
+---
+[![](https://komarev.com/ghpvc/?username=prashantrajput88&icon=0&color=0)](https://visitcount.itsvg.in)
 
-</div>
-
-## The idea behind the work
-
-> Data Science &amp; Data Analyst
-
-- 📍 Based in **Gurugram ,Haryana **
-- 🏢 Working at **Floor and Furnishing**
-- 👥 **1** followers · **0** following
-
-*Small, useful work over vague claims.*
-
-## Case studies
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/prashantrajput88/Py-python">Py-python</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Jupyter Notebook · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/prashantrajput88/statistics">statistics</a></b></td><td>Config files for my GitHub profile.<br/><sub>Jupyter Notebook · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/prashantrajput88/ML">ML</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Jupyter Notebook · 0 stars</sub></td></tr>
-</table>
-
-## Creative toolkit
-
-`Jupyter Notebook`
-
-## Make something memorable
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=prashantrajput88&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F129985000%3Fu%3D2e1c21cfdd51d610567280cdce4006589978afd9%26v%3D4" alt="prashantrajput88 social visual" />
-</p>
-
-<a href="https://github.com/prashantrajput88">GitHub</a>
-
-<p align="center"><sub>Prashant Kumar · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=prashantrajput88">GitSkins</a></sub></p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
