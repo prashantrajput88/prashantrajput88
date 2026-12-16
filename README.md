@@ -1,29 +1,18 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" alt="Prashant Kumar - Data Analyst" width="100%" />
+</p>
+
+<p align="center">
+  <a href="#selected-work"><b>Explore my work</b></a> &nbsp;·&nbsp;
+  <a href="mailto:REAL_EMAIL"><b>Email me</b></a>
+</p>
 
 <br>
 
-<h1>Prashant Singh Chauhan</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=24&pause=1200&color=86868B&center=true&vCenter=true&width=700&lines=Junior+Data+Analyst.;Turning+raw+data+into+clear+decisions." />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Python-1D1D1F?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-1D1D1F?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-1D1D1F?style=flat-square&logo=powerbi&logoColor=F2C811" />
-<img src="https://img.shields.io/badge/DAX-1D1D1F?style=flat-square" />
-<img src="https://img.shields.io/badge/Excel-1D1D1F?style=flat-square&logo=microsoftexcel&logoColor=white" />
-<img src="https://img.shields.io/badge/Apps%20Script-1D1D1F?style=flat-square&logo=google&logoColor=white" />
-
-<br><br>
-</div>
-
----
-
 <div align="center">
 
-<h2>Selected Work</h2>
-<p><font color="#86868B">Dashboards, automation and analysis built for real business use.</font></p>
+<h2 id="selected-work">Selected Work</h2>
+<p><font color="#8E8E93">Dashboards, automation and analysis built for real business use.</font></p>
 
 <table>
   <tr>
@@ -58,9 +47,26 @@
 
 <br>
 
+<h2>Skills</h2>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-1D1D1F?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-1D1D1F?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-1D1D1F?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-1D1D1F?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-1D1D1F?style=flat-square&logo=powerbi&logoColor=F2C811" />
+  <img src="https://img.shields.io/badge/DAX-1D1D1F?style=flat-square" />
+  <img src="https://img.shields.io/badge/Excel-1D1D1F?style=flat-square&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apps%20Script-1D1D1F?style=flat-square&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-1D1D1F?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jira-1D1D1F?style=flat-square&logo=jira&logoColor=white" />
+</p>
+
+<br>
+
 <h2>Activity</h2>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=prashantrajput88&show_icons=true&hide_border=true&theme=transparent&title_color=1D1D1F&text_color=86868B&icon_color=0071E3" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=prashantrajput88&show_icons=true&hide_border=true&theme=transparent&title_color=1D1D1F&text_color=8E8E93&icon_color=1B6EF3" />
 
 <br><br>
 
