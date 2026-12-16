@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Prashant Kumar - Data Analyst" width="100%" />
+  <img src="https://raw.githubusercontent.com/prashantrajput88/prashantrajput88/main/assets/hero.svg" alt="Prashant Kumar - Data Analyst" width="100%" />
 </p>
 
 <p align="center">
